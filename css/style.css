@@ -792,3 +792,18 @@ svg {
     right: 0;
   }
 }
+/* Keep floating note below portrait card on tablet view too */
+@media (max-width: 1024px) {
+  .hero-visual {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 12px;
+  }
+
+  .visual-note {
+    position: static;
+    transform: none;
+    margin-top: 4px;
+  }
+}
