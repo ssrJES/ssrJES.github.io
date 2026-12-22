@@ -731,3 +731,9 @@ html { scroll-behavior: smooth; }
     right: 10px;
   }
 }
+/* Center stacked hero buttons on mobile */
+@media (max-width: 620px) {
+  .hero-actions {
+    margin-inline: auto;
+  }
+}
