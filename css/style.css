@@ -737,3 +737,58 @@ html { scroll-behavior: smooth; }
     margin-inline: auto;
   }
 }
+/* Force both project card buttons to fill the full grid width equally */
+.projects-grid {
+  grid-template-columns: 1fr;
+}
+
+.project-card.project-trigger {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+/* Prevent horizontal dragging on tablet and smaller screens */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+main,
+section,
+header,
+footer,
+.container,
+.hero-grid,
+.about-grid,
+.skills-grid,
+.projects-grid,
+.timeline,
+.contact-box {
+  max-width: 100%;
+  min-width: 0;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+/* Tablet layout adjustments (768px - 1024px) */
+@media (max-width: 1024px) {
+  .hero-grid,
+  .about-grid,
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+  }
+
+  .visual-note {
+    right: 0;
+  }
+}
