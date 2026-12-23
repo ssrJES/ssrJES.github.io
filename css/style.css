@@ -807,3 +807,18 @@ svg {
     margin-top: 4px;
   }
 }
+/* Keep floating note below portrait card up to iPad Pro 13-inch (1366px) */
+@media (max-width: 1366px) {
+  .hero-visual {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 12px;
+  }
+
+  .visual-note {
+    position: static;
+    transform: none;
+    margin-top: 4px;
+  }
+}
